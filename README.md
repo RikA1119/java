@@ -1,75 +1,42 @@
-<header>
+# Java 練習
 
-<!--
-  <<< Author notes: Course header >>>
-  Include a 1280×640 image, course title in sentence case, and a concise description in emphasis.
-  In your repository settings: enable template repository, add your 1280×640 social image, auto delete head branches.
-  Add your open source license, GitHub uses MIT license.
--->
+Java 課程的練習作品，從基本輸出、條件判斷，到物件導向與 Swing 視窗程式。
 
-# Introduction to GitHub
+## 內容
 
-_Get started using GitHub in less than an hour._
+| 資料夾 | 主題 | 說明 |
+|---|---|---|
+| `Java/Java1` | Hello World | 基本文字輸出 |
+| `Java/Java2` | if 條件判斷 | 輸入 3、4、5 或 7，印出對應的星號圖形 |
+| `Java/Java3` | 三維向量 | 加、減、純量乘法、內積、外積 |
+| `Java/Java4` | 3×3 矩陣 | 單位矩陣、轉置、乘法、行列式、反矩陣 |
+| `Java/Java5` | 視窗程式：數字計算 | 計算兩數的最大公因數、最小公倍數，並判斷是否互質 |
+| `Java/Java6` | 視窗程式：小畫家 | 畫直線、矩形、圓角矩形和實心矩形，可選顏色 |
 
-</header>
+> `Java5` 和 `Java6` 目前只有編譯後的 `.class` 檔，原始碼待補。
 
-<!--
-  <<< Author notes: Step 1 >>>
-  Choose 3-5 steps for your course.
-  The first step is always the hardest, so pick something easy!
-  Link to docs.github.com for further explanations.
-  Encourage users to open new tabs for steps!
--->
+## 執行方式
 
-## Step 1: Create a branch
+需要先安裝 JDK。以下指令都在專案根目錄執行。
 
-_Welcome to "Introduction to GitHub"! :wave:_
+```bash
+# Java1：Hello World
+javac -encoding UTF-8 -d out/Java1 Java/Java1/src/j1/helloworld.java
+java -cp out/Java1 j1.helloworld
 
-**What is GitHub?**: GitHub is a collaboration platform that uses _[Git](https://docs.github.com/get-started/quickstart/github-glossary#git)_ for versioning. GitHub is a popular place to share and contribute to [open-source](https://docs.github.com/get-started/quickstart/github-glossary#open-source) software.
-<br>:tv: [Video: What is GitHub?](https://www.youtube.com/watch?v=pBy1zgt0XPc)
+# Java2：星號圖形（執行後輸入 3、4、5 或 7）
+javac -encoding UTF-8 -d out/Java2 Java/Java2/src/j2/If_else_test.java
+java -cp out/Java2 j2.If_else_test
 
-**What is a repository?**: A _[repository](https://docs.github.com/get-started/quickstart/github-glossary#repository)_ is a project containing files and folders. A repository tracks versions of files and folders. For more information, see "[About repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)" from GitHub Docs.
+# Java3：三維向量
+javac -encoding UTF-8 -d out/Java3 Java/Java3/src/J3/vector_3D.java Java/Java3/src/J3/vector_3D_test.java
+java -cp out/Java3 J3.vector_3D_test
 
-**What is a branch?**: A _[branch](https://docs.github.com/en/get-started/quickstart/github-glossary#branch)_ is a parallel version of your repository. By default, your repository has one branch named `main` and it is considered to be the definitive branch. Creating additional branches allows you to copy the `main` branch of your repository and safely make any changes without disrupting the main project. Many people use branches to work on specific features without affecting any other parts of the project.
+# Java4：3×3 矩陣
+javac -encoding UTF-8 -d out/Java4 Java/Java4/src/Matrix3x3.java Java/Java4/src/MatrixTest.java
+java -cp out/Java4 MatrixTest
 
-Branches allow you to separate your work from the `main` branch. In other words, everyone's work is safe while you contribute. For more information, see "[About branches](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches)".
-
-**What is a profile README?**: A _[profile README](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme)_ is essentially an "About me" section on your GitHub profile where you can share information about yourself with the community on GitHub.com. GitHub shows your profile README at the top of your profile page. For more information, see "[Managing your profile README](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme)".
-
-![profile-readme-example](/images/profile-readme-example.png)
-
-### :keyboard: Activity: Your first branch
-
-1. Open a new browser tab and navigate to your newly made repository. Then, work on the steps in your second tab while you read the instructions in this tab.
-2. Navigate to the **< > Code** tab in the header menu of your repository.
-
-   ![code-tab](/images/code-tab.png)
-
-3. Click on the **main** branch drop-down.
-
-   ![main-branch-dropdown](/images/main-branch-dropdown.png)
-
-4. In the field, name your branch `my-first-branch`. In this case, the name must be `my-first-branch` to trigger the course workflow.
-5. Click **Create branch: my-first-branch** to create your branch.
-
-   ![create-branch-button](/images/create-branch-button.png)
-
-   The branch will automatically switch to the one you have just created.
-   The **main** branch drop-down bar will reflect your new branch and display the new branch name.
-
-6. Wait about 20 seconds then refresh this page (the one you're following instructions from). [GitHub Actions](https://docs.github.com/en/actions) will automatically update to the next step.
-
-<footer>
-
-<!--
-  <<< Author notes: Footer >>>
-  Add a link to get support, GitHub status page, code of conduct, license link.
--->
-
----
-
-Get help: [Post in our discussion board](https://github.com/orgs/skills/discussions/categories/introduction-to-github) &bull; [Review the GitHub status page](https://www.githubstatus.com/)
-
-&copy; 2024 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
-</footer>
+# Java5、Java6：直接執行編譯好的視窗程式
+java -cp Java/Java5/bin GUI_GCD_LCM_RP
+java -cp Java/Java6/bin Painter
+```
